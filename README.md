@@ -1,1 +1,3 @@
-# tds-ga6-chart-1797634109
+# TDS 2026 Sep GA6 - The chart without a CSV
+
+Automated chart data extraction report.
